@@ -1,0 +1,4 @@
+/*! Copyright 2026 Adobe
+All Rights Reserved. */
+import{S as k,S as q}from"./RemoteShoppingAssistance2.js";import"@dropins/tools/preact-jsx-runtime.js";import"@dropins/tools/lib.js";import"@dropins/tools/event-bus.js";import"@dropins/tools/recaptcha.js";import"./createCustomerAddress.js";import"../fragments.js";import"./setReCaptchaToken.js";import"@dropins/tools/fetch-graphql.js";import"./getAdobeCommerceOptimizerData.js";import"./transform-attributes-form.js";import"@dropins/tools/preact-hooks.js";import"./simplifyTransformAttributesForm.js";import"./usePasswordValidationMessage.js";import"@dropins/tools/i18n.js";import"./Button.js";import"@dropins/tools/preact-compat.js";import"@dropins/tools/components.js";import"./RemoteShoppingAssistance.js";import"./focusOnEmptyPasswordField.js";import"./resendConfirmationEmail.js";import"./SkeletonLoader.js";export{k as SignUpForm,q as default};
+//# sourceMappingURL=index3.js.map
